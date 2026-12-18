@@ -1,0 +1,218 @@
+{
+  "window": {
+    "start": "2011-12",
+    "end": "2024-25",
+    "years": 13
+  },
+  "universes": {
+    "core": [
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Odisha",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "major": [
+      "Andhra Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Gujarat",
+      "Haryana",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha",
+      "Punjab",
+      "Rajasthan",
+      "Tamil Nadu",
+      "Telangana",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "uts": [
+      "Andaman & Nicobar Islands",
+      "Chandigarh",
+      "Delhi",
+      "Jammu & Kashmir",
+      "Puducherry"
+    ],
+    "excluded_states": [
+      "Nagaland"
+    ]
+  },
+  "weighted_avg_core": {
+    "start": 61756.07045426984,
+    "end": 116514.64961200852,
+    "cagr_pct": 5.00446341073113
+  },
+  "median_cagr_core": 4.72809695176879,
+  "core_start": {
+    "universe": "core_27_states",
+    "fy": "2011-12",
+    "n_states": 27,
+    "richest": "Goa",
+    "richest_pc": 259444.0,
+    "poorest": "Bihar",
+    "poorest_pc": 21750.0,
+    "rich_poor_ratio": 11.928459770114943,
+    "abs_gap_rs": 237694.0,
+    "top5_bottom5_ratio": 4.166347332263131,
+    "top5_bottom5_gap_rs": 110061.59999999999,
+    "mean_unweighted": 77473.66666666667,
+    "mean_weighted": 61756.07045426983,
+    "cv_unweighted": 0.5964082763700128,
+    "cv_weighted": 0.465119046850319
+  },
+  "core_end": {
+    "universe": "core_27_states",
+    "fy": "2024-25",
+    "n_states": 27,
+    "richest": "Goa",
+    "richest_pc": 342404.0,
+    "poorest": "Bihar",
+    "poorest_pc": 36264.0,
+    "rich_poor_ratio": 9.441981028016766,
+    "abs_gap_rs": 306140.0,
+    "top5_bottom5_ratio": 4.185521713447536,
+    "top5_bottom5_gap_rs": 191981.2,
+    "mean_unweighted": 142051.25925925927,
+    "mean_weighted": 116514.64961200849,
+    "cv_unweighted": 0.5052483420680097,
+    "cv_weighted": 0.5237612182846854
+  },
+  "major_start": {
+    "universe": "major_18_states",
+    "fy": "2011-12",
+    "n_states": 18,
+    "richest": "Haryana",
+    "richest_pc": 106085.0,
+    "poorest": "Bihar",
+    "poorest_pc": 21750.0,
+    "rich_poor_ratio": 4.877471264367816,
+    "abs_gap_rs": 84335.0,
+    "top5_bottom5_ratio": 2.7829552002099365,
+    "top5_bottom5_gap_rs": 62507.2,
+    "mean_unweighted": 67096.55555555556,
+    "mean_weighted": 61055.144010972734,
+    "cv_unweighted": 0.38978532210976014,
+    "cv_weighted": 0.4553937959374861
+  },
+  "major_end": {
+    "universe": "major_18_states",
+    "fy": "2024-25",
+    "n_states": 18,
+    "richest": "Gujarat",
+    "richest_pc": 208895.0,
+    "poorest": "Bihar",
+    "poorest_pc": 36264.0,
+    "rich_poor_ratio": 5.760395984998897,
+    "abs_gap_rs": 172631.0,
+    "top5_bottom5_ratio": 3.131701192718142,
+    "top5_bottom5_gap_rs": 135832.0,
+    "mean_unweighted": 129184.88888888889,
+    "mean_weighted": 115728.75256191797,
+    "cv_unweighted": 0.4390672576535112,
+    "cv_weighted": 0.5260639715003502
+  },
+  "beta_core": {
+    "n": 27,
+    "slope_pp_per_log_unit": -0.26524120420235664,
+    "intercept": 7.7969137837933165,
+    "pearson_r_log_initial_vs_cagr": -0.10139603094281602,
+    "r_squared": 0.010281155090956503,
+    "pearson_r_initial_vs_cagr": -0.24854785849528999
+  },
+  "beta_major": {
+    "n": 18,
+    "slope_pp_per_log_unit": 0.7909619971164984,
+    "intercept": -3.7395464415780095,
+    "pearson_r_log_initial_vs_cagr": 0.365742147024591,
+    "r_squared": 0.13376731811015755,
+    "pearson_r_initial_vs_cagr": 0.3506745679605493
+  },
+  "top_growth": {
+    "Mizoram": {
+      "cagr_pct": 8.53,
+      "growth_pct": 189.87
+    },
+    "Gujarat": {
+      "cagr_pct": 6.92,
+      "growth_pct": 138.79
+    },
+    "Karnataka": {
+      "cagr_pct": 6.65,
+      "growth_pct": 130.88
+    },
+    "Tripura": {
+      "cagr_pct": 6.3,
+      "growth_pct": 121.27
+    },
+    "Tamil Nadu": {
+      "cagr_pct": 5.96,
+      "growth_pct": 112.38
+    }
+  },
+  "bottom_growth": {
+    "Goa": {
+      "cagr_pct": 2.16,
+      "growth_pct": 31.98
+    },
+    "Meghalaya": {
+      "cagr_pct": 2.7,
+      "growth_pct": 41.45
+    },
+    "Uttarakhand": {
+      "cagr_pct": 3.46,
+      "growth_pct": 55.68
+    },
+    "Punjab": {
+      "cagr_pct": 3.69,
+      "growth_pct": 60.2
+    },
+    "West Bengal": {
+      "cagr_pct": 3.86,
+      "growth_pct": 63.65
+    }
+  },
+  "high_growth_low_income": [
+    "Tripura",
+    "Odisha",
+    "Assam",
+    "Madhya Pradesh"
+  ],
+  "states_above_avg_cagr": 10,
+  "core_pop_end_mn": 1367.0695824980926,
+  "pop_share_below_avg_end_pct": 58.846564700876215,
+  "pop_share_below_60pct_avg_end_pct": 30.18740759071238,
+  "states_below_60pct_avg_end": [
+    "Jharkhand",
+    "Manipur",
+    "Uttar Pradesh",
+    "Bihar"
+  ]
+}
