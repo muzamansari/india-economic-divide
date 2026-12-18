@@ -2,7 +2,7 @@
 
 **In 2024-25 an average resident of Gujarat or Karnataka produced almost six times as much as one in Bihar, up from about four times in 2011-12. Thirteen years of fast national growth have widened the gap between India's large states, not narrowed it.**
 
-*By [Your Name] | Data: Reserve Bank of India, Handbook of Statistics on Indian States 2025-26*
+*By Muzammil Ansari | Data: Reserve Bank of India, Handbook of Statistics on Indian States 2025-26*
 
 ---
 
